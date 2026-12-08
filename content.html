@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Earth Day - Content and Stories</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="search.js" defer></script>
+</head>
+<body>
+    <main class="content-page">
+        <header>
+            <div class="page-title">4. Content</div>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="event.html">Event</a>
+                <a href="news.html">News</a>
+                <a href="content.html" aria-current="page">Content</a>
+                <a href="clips.html">Clips</a>
+                <a href="about.html">About us</a>
+                <a href="social-media.html">Social Media</a>
+                <a href="feedback.html">Feedback</a>
+                <form class="search site-search" role="search">
+                    <label class="visually-hidden" for="site-search">Search this site</label>
+                    <input id="site-search" type="search" placeholder="Search this site" required>
+                    <button type="submit">Search</button>
+                </form>
+            </nav>
+            <div class="search-results" id="search-results" aria-live="polite" hidden></div>
+        </header>
+
+        <section class="content-layout" aria-labelledby="content-heading">
+            <p class="content-kicker">Advance Climate Education</p>
+            <figure class="content-hero">
+                <img src="content-end-plastics.jpg" alt="A plastic bag floating beneath the ocean surface">
+            </figure>
+            <article class="content-story">
+                <h1 id="content-heading">End Plastics</h1>
+                <p>Plastic pollution can persist for generations, harming wildlife and contaminating ecosystems. Reducing unnecessary plastic, choosing reusable options and improving waste management are essential steps toward preventing more pollution.</p>
+                <p>Researchers are also studying microorganisms and enzymes that may help break down some plastics. These discoveries are still being explored, but they could contribute to future waste solutions alongside prevention, reuse and recycling.</p>
+                <hr class="content-divider">
+            </article>
+
+            <article class="content-feature" aria-labelledby="featured-content-heading">
+                <p class="content-feature-kicker">Ideas for a healthier planet</p>
+                <h2 id="featured-content-heading">More stories and perspectives</h2>
+                <div class="content-feature-grid">
+                    <section class="content-feature-story" aria-labelledby="enzyme-heading">
+                        <p class="content-story-label">Science &amp; solutions</p>
+                        <h3 id="enzyme-heading">Could an enzyme help break down plastic?</h3>
+                        <p>Researchers have identified bacteria that produce enzymes capable of breaking down certain plastics. One enzyme has earned the nickname “Pac-Man” because it breaks plastic material into smaller molecules. The discovery offers a promising research direction, although more work is needed before it can become a practical waste solution.</p>
+                    </section>
+                    <section class="content-feature-story" aria-labelledby="stewardship-heading">
+                        <p class="content-story-label">People &amp; planet</p>
+                        <h3 id="stewardship-heading">A call to care for our common home</h3>
+                        <p>Environmental stewardship is a responsibility shared across communities and traditions. The article describes a faith-based call to care for nature, promote more sustainable ways of living, and recognize that environmental damage often affects vulnerable communities most. It encourages people to turn concern into thoughtful choices and collective action.</p>
+                    </section>
+                </div>
+            </article>
+
+            <section class="content-resource-section" aria-labelledby="more-reading-heading">
+                <p class="content-feature-kicker">Read more</p>
+                <h2 id="more-reading-heading">Explore more Earth Day stories</h2>
+                <div class="content-resource-grid">
+                    <a class="content-resource-card" href="https://www.earthday.org/positive-news-you-can-use-protecting-wildlife-and-restoring-nature/" target="_blank" rel="noopener noreferrer">
+                        <img src="wildlife-restoration-feature.png" alt="Wildlife in a natural landscape at dusk">
+                        <span class="content-story-label">Climate action</span>
+                        <h3>Positive News You Can Use: Protecting Wildlife and Restoring Nature</h3>
+                        <span class="content-resource-cta">Read the story <span aria-hidden="true">&rarr;</span></span>
+                    </a>
+                    <a class="content-resource-card" href="https://www.earthday.org/keep-deforestation-out-of-the-defense-bill/" target="_blank" rel="noopener noreferrer">
+                        <img src="deforestation-feature.png" alt="A forest landscape cleared by deforestation">
+                        <span class="content-story-label">Conservation and biodiversity</span>
+                        <h3>Keep Deforestation Out of the Defense Bill</h3>
+                        <span class="content-resource-cta">Read the story <span aria-hidden="true">&rarr;</span></span>
+                    </a>
+                </div>
+            </section>
+        </section>
+    </main>
+</body>
+</html>

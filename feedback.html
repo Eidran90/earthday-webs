@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Earth Day - Feedback</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="search.js" defer></script>
+</head>
+<body>
+    <main class="feedback-page">
+        <header>
+            <div class="page-title">8. Feedback</div>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="event.html">Event</a>
+                <a href="news.html">News</a>
+                <a href="content.html">Content</a>
+                <a href="clips.html">Clips</a>
+                <a href="about.html">About us</a>
+                <a href="social-media.html">Social Media</a>
+                <a href="feedback.html" aria-current="page">Feedback</a>
+                <form class="search site-search" role="search">
+                    <label class="visually-hidden" for="site-search">Search this site</label>
+                    <input id="site-search" type="search" placeholder="Search this site" required>
+                    <button type="submit">Search</button>
+                </form>
+            </nav>
+            <div class="search-results" id="search-results" aria-live="polite" hidden></div>
+        </header>
+
+        <section class="feedback-content" aria-labelledby="feedback-heading">
+            <div class="feedback-intro">
+                <p class="feedback-eyebrow">Your voice matters</p>
+                <h1 id="feedback-heading">How was your experience?</h1>
+                <p>
+                    We would love to hear what you thought. Your feedback helps us
+                    improve our events and make them better for everyone.
+                </p>
+            </div>
+            <form class="feedback-form">
+                <fieldset class="feedback-rating">
+                    <legend>How would you rate your experience?</legend>
+                    <div class="rating-options">
+                        <label><input type="radio" name="rating" value="1" required><span>1</span><small>Poor</small></label>
+                        <label><input type="radio" name="rating" value="2"><span>2</span><small>Fair</small></label>
+                        <label><input type="radio" name="rating" value="3"><span>3</span><small>Good</small></label>
+                        <label><input type="radio" name="rating" value="4"><span>4</span><small>Very good</small></label>
+                        <label><input type="radio" name="rating" value="5"><span>5</span><small>Excellent</small></label>
+                    </div>
+                </fieldset>
+                <div class="feedback-field">
+                    <label for="feedback-comments">What went well, and what could we improve?</label>
+                    <textarea id="feedback-comments" name="comments" rows="5" placeholder="Share your thoughts..."></textarea>
+                </div>
+                <button class="feedback-submit" type="button" disabled>Submit feedback</button>
+                <p class="feedback-note">This form is a preview and does not send responses yet.</p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

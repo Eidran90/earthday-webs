@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Earth Day - About Us</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="search.js" defer></script>
+</head>
+<body>
+    <main class="about-page">
+        <header>
+            <div class="page-title">6. About us</div>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="event.html">Event</a>
+                <a href="news.html">News</a>
+                <a href="content.html">Content</a>
+                <a href="clips.html">Clips</a>
+                <a href="about.html" aria-current="page">About us</a>
+                <a href="social-media.html">Social Media</a>
+                <a href="feedback.html">Feedback</a>
+                <form class="search site-search" role="search">
+                    <label class="visually-hidden" for="site-search">Search this site</label>
+                    <input id="site-search" type="search" placeholder="Search this site" required>
+                    <button type="submit">Search</button>
+                </form>
+            </nav>
+            <div class="search-results" id="search-results" aria-live="polite" hidden></div>
+        </header>
+
+        <section class="about-content" aria-labelledby="about-heading">
+            <div class="about-intro">
+                <p class="about-eyebrow">About London Earth Day</p>
+                <h1 id="about-heading">Our planet. Our responsibility.</h1>
+                <p class="about-lead">We bring people together to protect the planet, every day of the year.</p>
+            </div>
+
+            <div class="about-main-grid">
+                <article class="about-card company-info">
+                    <p class="about-card-label">Who we are</p>
+                    <h2>Building a healthier future together</h2>
+                    <p>Working with more than 150,000 partners across over 192 countries, we advance environmental education, mobilize communities, and drive action to create a healthier future for people and the planet.</p>
+                    <div class="about-stats" aria-label="Our global impact">
+                        <div><strong>150,000+</strong><span>Partners</span></div>
+                        <div><strong>192+</strong><span>Countries</span></div>
+                    </div>
+                </article>
+
+                <aside class="about-side">
+                    <article class="about-card how-it-works">
+                        <p class="about-card-label">How it works</p>
+                        <h2>Learn. Act. Inspire.</h2>
+                        <p>Discover local Earth Day events, share practical ideas and take action in your community.</p>
+                        <details class="about-action-picker">
+                            <summary>Choose an action to try</summary>
+                            <ul>
+                                <li>Carry a reusable cup or bag.</li>
+                                <li>Walk, cycle or take public transport for one trip.</li>
+                                <li>Invite a friend to a local clean-up or nature event.</li>
+                            </ul>
+                        </details>
+                    </article>
+                    <article class="about-card contact-details">
+                        <p class="about-card-label">Get in touch</p>
+                        <h2>Contact details</h2>
+                        <p><span>Email</span><a href="mailto:londonearthorg@gmail.com">londonearthorg@gmail.com</a></p>
+                        <p><span>Phone</span><a href="tel:+442098457216">02098457216</a></p>
+                    </article>
+                </aside>
+            </div>
+        </section>
+
+        <section class="about-options" aria-label="More about us">
+            <a class="about-card about-option" href="social-media.html">Social Media</a>
+            <a class="about-card about-option" href="feedback.html">Feedback</a>
+        </section>
+    </main>
+</body>
+</html>

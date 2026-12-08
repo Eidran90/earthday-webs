@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Earth Day - Homepage</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="search.js" defer></script>
+</head>
+<body>
+    <main class="homepage">
+        <header>
+            <div class="home-header-row">
+                <a class="home-brand" href="index.html" aria-label="London Earth Day home">
+                    <img class="brand-logo" src="earthday-org-logo.jpg" alt="">
+                    <span>
+                        <strong>London Earth Day</strong>
+                        <small>Local action. Global impact.</small>
+                    </span>
+                </a>
+            </div>
+            <nav aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="event.html">Event</a>
+                <a href="news.html">News</a>
+                <a href="content.html">Content</a>
+                <a href="clips.html">Clips</a>
+                <a href="about.html">About us</a>
+                <a href="social-media.html">Social Media</a>
+                <a href="feedback.html">Feedback</a>
+                <form class="search site-search" role="search">
+                    <label class="visually-hidden" for="site-search">Search this site</label>
+                    <input id="site-search" type="search" placeholder="Search this site" required>
+                    <button type="submit">Search</button>
+                </form>
+            </nav>
+            <div class="search-results" id="search-results" aria-live="polite" hidden></div>
+        </header>
+
+        <section class="home-hero" aria-labelledby="welcome-heading">
+            <div class="home-hero-copy">
+                <p class="home-eyebrow">Earth Day, every day</p>
+                <h1 id="welcome-heading">A healthier planet starts with us.</h1>
+                <p>Celebrate our planet, discover what is happening in London and find practical ways to make a positive difference.</p>
+                <div class="home-hero-actions">
+                    <a class="home-button home-button-primary" href="event.html">Explore the event</a>
+                    <a class="home-button home-button-secondary" href="content.html">Discover stories</a>
+                </div>
+            </div>
+            <figure class="home-hero-visual">
+                <img src="earthday-farm.jpg" alt="A farmer tending a green field, with fresh vegetables shown alongside">
+                <figcaption>Growing a more sustainable future together</figcaption>
+            </figure>
+        </section>
+
+        <section class="home-impact" aria-labelledby="impact-heading">
+            <div class="home-impact-copy">
+                <p class="home-eyebrow">Our impact</p>
+                <h2 id="impact-heading">Small actions add up to lasting change.</h2>
+                <p>We bring people together to celebrate nature, share ideas and take action for a greener future. These 2023 highlights show how everyday choices can make a measurable difference.</p>
+                <a class="home-text-link" href="about.html">Learn more about us <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <figure class="home-impact-visual">
+                <img src="earthday-achievements.jpeg" alt="Earth Day 2023 achievements: plastic removed, renewable electricity and local suppliers">
+                <figcaption>Earth Day achievements shared for 2023</figcaption>
+            </figure>
+        </section>
+
+        <section class="home-explore" aria-labelledby="explore-heading">
+            <p class="home-eyebrow">Get involved</p>
+            <h2 id="explore-heading">Find your way to make a difference</h2>
+            <div class="home-explore-grid">
+                <a class="home-explore-card" href="event.html">
+                    <span class="home-card-number">01</span>
+                    <h3>Join an event</h3>
+                    <p>Find out about this year’s Earth Day focus and ways to take part.</p>
+                    <span class="home-text-link">Explore events <span aria-hidden="true">&rarr;</span></span>
+                </a>
+                <a class="home-explore-card" href="content.html">
+                    <span class="home-card-number">02</span>
+                    <h3>Learn and be inspired</h3>
+                    <p>Read stories and discover ideas for protecting our shared planet.</p>
+                    <span class="home-text-link">Explore stories <span aria-hidden="true">&rarr;</span></span>
+                </a>
+                <a class="home-explore-card" href="social-media.html">
+                    <span class="home-card-number">03</span>
+                    <h3>Stay connected</h3>
+                    <p>Follow the conversation and share positive action with others.</p>
+                    <span class="home-text-link">Follow us <span aria-hidden="true">&rarr;</span></span>
+                </a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

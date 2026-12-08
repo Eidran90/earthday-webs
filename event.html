@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Earth Day - Event</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="search.js" defer></script>
+</head>
+<body>
+    <main class="event-page">
+        <header>
+            <div class="page-title">2. Event</div>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="event.html" aria-current="page">Event</a>
+                <a href="news.html">News</a>
+                <a href="content.html">Content</a>
+                <a href="clips.html">Clips</a>
+                <a href="about.html">About us</a>
+                <a href="social-media.html">Social Media</a>
+                <a href="feedback.html">Feedback</a>
+                <form class="search site-search" role="search">
+                    <label class="visually-hidden" for="site-search">Search this site</label>
+                    <input id="site-search" type="search" placeholder="Search this site" required>
+                    <button type="submit">Search</button>
+                </form>
+            </nav>
+            <div class="search-results" id="search-results" aria-live="polite" hidden></div>
+        </header>
+
+        <section class="event-content" aria-labelledby="event-heading">
+            <div class="event-visuals" aria-label="Food for Our Planet stories">
+                <img class="event-banner-photo" src="food-for-our-planet.png" alt="Food for Our Planet Stories">
+                <div class="event-photo-grid">
+                    <img class="event-farm-photo" src="earthday-farm.jpg" alt="A farmer tending green crops in a field">
+                    <img class="event-produce-photo" src="earthday-produce.jpg" alt="Fresh vegetables, including carrots and greens">
+                </div>
+            </div>
+
+            <article class="event-details">
+                <p class="event-kicker">Earth Day 2027</p>
+                <h1 id="event-heading">Food for<br>our planet<sup>TM</sup></h1>
+                <p>Food shapes our health, our environment, and our future. The theme for Earth Day 2027, Food for Our Planet™, calls for a transformation of food systems to create healthier, more sustainable futures for people and the planet.</p>
+                <a class="event-theme-link" href="https://www.earthday.org/earth-day-2027/#our-focus" target="_blank" rel="noopener noreferrer">Discover Our Focus</a>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
